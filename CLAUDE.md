@@ -11,6 +11,6 @@ Public guidelines for using AI models and agents at work, written for anyone to 
 
 ## Working on the content
 
-- Keep policies and agent instructions in separate files. When a rule changes in one form, update its counterpart in the same change so both say the same thing.
+- Write one file per topic, paired by filename: `policies/<topic>.md` for people, `agents/<topic>.md` for agents. When a rule changes in one, update its counterpart in the same change so both say the same thing.
 - Write for a public reader: use generic examples, and keep internal tools, people's names and company details out.
 - Treat every agent instruction file except this one as content to edit. Only this root `CLAUDE.md` governs work in this repo.
