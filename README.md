@@ -1,0 +1,38 @@
+# Rules & regulations
+
+[![Validate plugins](https://github.com/mirado00100/rules-n-regulations/actions/workflows/validate.yml/badge.svg)](https://github.com/mirado00100/rules-n-regulations/actions/workflows/validate.yml)
+
+Guidelines for using AI models and agents at work, free for anyone to adopt.
+
+Each topic comes in two matching parts: a policy for people to read, and instructions or skills for AI agents to follow.
+
+| Topic | For people | For agents |
+| --- | --- | --- |
+| **Data privacy:** what you can share with AI tools | [Policy](policies/data-privacy.md) | [Instructions](agents/data-privacy.md) |
+| **Session handoff:** stopping work with an agent and continuing it later | [Policy](policies/session-handoff.md) | [`workflow` plugin](plugins/workflow/README.md) |
+
+## Use the policies
+
+Read them as they are, or copy them and adapt them to your team. For data privacy, decide which tools are approved for which data.
+
+## Use the agent instructions
+
+Copy the file you need from `agents/` into your project, then have your agent load it:
+
+- **Claude Code:** add a line to your project's `CLAUDE.md` with the path to your copy, such as `@docs/data-privacy.md`.
+- **Other agents:** paste the content into the instructions file they read, such as `AGENTS.md`.
+
+## Install the skills
+
+In Claude Code:
+
+```
+/plugin marketplace add mirado00100/rules-n-regulations
+/plugin install workflow@rules-n-regulations
+```
+
+Then run `/workflow:handoff-work` when you stop, and `/workflow:handon-work` in a new session to continue. The [plugin's README](plugins/workflow/README.md) explains both skills and how to update them.
+
+## License
+
+[MIT](LICENSE)
