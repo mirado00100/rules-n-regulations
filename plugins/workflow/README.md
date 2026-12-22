@@ -4,12 +4,36 @@ Claude Code skills for everyday work.
 
 ## Stop and continue work
 
-- **`handoff-work`**: run it when you stop. It checks the state of the project and writes a one-page `handoff-<topic>.md`, with the decisions you confirmed kept apart from the ones Claude only proposed.
-- **`handon-work`**: run it in a new session. It reads the handoff, compares it with the project, tells you what changed and what comes next, then waits for you.
+- **`handoff-work`**: run it when you stop. It checks the state of the project and writes a one-page handoff: where the work is (repository, branch, worktree, unpushed changes), what comes next, and the decisions, with those you confirmed kept apart from the ones Claude only proposed.
+- **`handon-work`**: run it in a new session. It finds your handoffs from every project, reads the one you choose, compares it with the project, tells you what changed and what comes next, then waits for you.
 
 You can also ask in plain words, such as "I'm stopping here, let's continue tomorrow".
 
-The handoff files are meant to stay out of Git. If they aren't ignored yet, `handoff-work` asks before adding a rule to your global Git ignore file.
+## Where handoffs are saved
+
+All handoffs, from every project, go in one folder on your computer:
+
+```
+<your folder>/<project>/handoff-<topic>.md
+```
+
+The first time you run either skill, it asks which folder to use. Choose a private one outside your repositories, such as `~/handoffs`. The files then need no Git ignore rule.
+
+Your choice is saved in `~/.config/workflow/config.json`, a small settings file in your home folder that all your projects share:
+
+```json
+{ "handoffFolder": "/Users/you/handoffs" }
+```
+
+To change the folder, move your files and edit that path. If you delete the config, the skills ask again; your handoffs aren't affected.
+
+The folder is outside your projects, so Claude Code may ask for permission to use it. To avoid that, add it to `~/.claude/settings.json`, along with any settings already there:
+
+```json
+{ "permissions": { "additionalDirectories": ["~/handoffs"] } }
+```
+
+If you used a version before 0.3.0, your handoffs are in your projects' root folders. The skills offer to move them when they find them. Keep any `handoff-*.md` Git ignore rule until all of them are moved.
 
 ## Install
 

@@ -12,31 +12,31 @@ Aim for one page, in this order:
 
 1. **Goal**, in your own words.
 2. **Next action:** one concrete step.
-3. **State:** what is done, what is in progress, and what was tested, with the date and the branch.
-4. **Decisions**, each with its reason. List the ones you confirmed separately from the ones the agent proposed. Otherwise the agent may treat its own suggestions as your choices.
-5. **Open questions**, in the order to answer them.
-6. **Dead ends:** what was tried and why it failed.
-7. **Links** to files, commits and documents, rather than copies that go out of date.
+3. **Where the work is:** the date, the computer and the full path of the project. For code, add the repository's address, the branch, the last commit, the worktree if there is one, how to run and test it, and any changes that aren't committed or pushed. For other work, add the documents and links needed.
+4. **State:** what is done, what is in progress, and what was tested.
+5. **Decisions**, each with its reason. List the ones you confirmed separately from the ones the agent proposed. Otherwise the agent may treat its own suggestions as your choices.
+6. **Open questions**, in the order to answer them.
+7. **Dead ends:** what was tried and why it failed.
+8. **Links** to files, commits and documents, rather than copies that go out of date.
+
+The file is stored away from the project, so it must be enough on its own to find the work and continue.
 
 If you have more detail than fits, put it in a second file, `handoff-<topic>-notes.md`, and link to it.
 
 ## Where to keep it
 
-Name it `handoff-<topic>.md` and put it in the project's root folder. Leave the date out of the name, because you update the same file. If you use Git worktrees, put it in the main checkout, because a file in a worktree is lost when you remove the worktree.
+Keep the handoffs from all your projects in one private folder on your computer, outside your repositories, with a subfolder per project: `<your folder>/<project>/handoff-<topic>.md`. You can then find any unfinished work in one place, and Git can't publish a handoff by accident. Leave the date out of the name, because you update the same file.
 
-Make Git ignore these files in every repository on your computer, so that none is published by accident:
-
-1. Run `git config --global core.excludesfile` to find your global ignore file. If it prints nothing, use `~/.config/git/ignore`, and create it if needed.
-2. Add this line to it: `handoff-*.md`
-3. In a repository, run `git check-ignore -v handoff-test.md`. It should print the rule.
+The skills ask for this folder the first time and save your choice in `~/.config/workflow/config.json`, which applies to every project on the computer.
 
 Know the limits:
 
-- Git doesn't back up an ignored file. It exists only on your computer.
-- `git clean -fdx` deletes ignored files.
-- The rule has no effect on a file Git already tracks.
+- The folder is backed up only if you back it up. If you use a synced folder, treat the sync service as another outside company.
+- The handoff describes your work but doesn't contain it. Commit and push code that someone needs on another computer.
 
-To hand work to someone else, send them the file or, in a private repository, commit it on purpose with `git add -f`. Even an ignored file should contain no passwords, keys or personal data, because the agent reads it. See [Data privacy](data-privacy.md).
+To hand work to someone else, send them the file and make sure they can reach the repository or documents it names. Paths on your computer won't work on theirs.
+
+A handoff should contain no passwords, keys or personal data, because the agent reads it. See [Data privacy](data-privacy.md).
 
 Keep permanent information elsewhere: rules in the project's agent instructions, such as `CLAUDE.md`, and lasting decisions in its decision records.
 
@@ -44,11 +44,11 @@ Keep permanent information elsewhere: rules in the project's agent instructions,
 
 1. Run `handoff-work`, or ask for a handoff, while the session is still fresh, not when it is almost full.
 2. Read it before you close. Only you can tell whether a decision is recorded correctly.
-3. If your agent has a memory, have it save one line saying where the file is.
+3. Check what isn't committed or pushed, and push it if you will continue on another computer.
 
 ## When you continue
 
-1. Run `handon-work`, or start with: "Read `handoff-<topic>.md`, check it against the project, and tell me the next step." If you work in a Git worktree, give the full path to the file in the main checkout.
+1. Run `handon-work`, or start with: "Read `<full path to the handoff>`, check it against the project, and tell me the next step." The skill lists the handoffs from all your projects, so you can run it from any folder.
 2. Correct anything that changed since.
 3. Update the same file when you stop again.
 4. Delete it when the work is done, after moving lasting decisions to their permanent place.
