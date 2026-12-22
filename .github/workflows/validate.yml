@@ -1,0 +1,31 @@
+name: Validate plugins
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Install Claude Code
+        run: npm install -g @anthropic-ai/claude-code@2.1.355
+
+      # --strict: without it, a skill with a broken header only gives a warning.
+      - name: Validate the marketplace and every plugin
+        run: |
+          status=0
+          for path in . plugins/*/; do
+            echo "== $path"
+            claude plugin validate "$path" --strict || status=1
+          done
+          exit $status
