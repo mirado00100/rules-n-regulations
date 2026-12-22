@@ -12,7 +12,7 @@ Aim for one page, in this order:
 
 1. **Goal**, in your own words.
 2. **Next action:** one concrete step.
-3. **State:** what is done, what is in progress, and what was tested, with the date.
+3. **State:** what is done, what is in progress, and what was tested, with the date and the branch.
 4. **Decisions**, each with its reason. List the ones you confirmed separately from the ones the agent proposed. Otherwise the agent may treat its own suggestions as your choices.
 5. **Open questions**, in the order to answer them.
 6. **Dead ends:** what was tried and why it failed.
@@ -22,7 +22,7 @@ If you have more detail than fits, put it in a second file, `handoff-<topic>-not
 
 ## Where to keep it
 
-Name it `handoff-<topic>.md` and put it in the project's root folder. Leave the date out of the name, because you update the same file.
+Name it `handoff-<topic>.md` and put it in the project's root folder. Leave the date out of the name, because you update the same file. If you use Git worktrees, put it in the main checkout, because a file in a worktree is lost when you remove the worktree.
 
 Make Git ignore these files in every repository on your computer, so that none is published by accident:
 
@@ -48,7 +48,7 @@ Keep permanent information elsewhere: rules in the project's agent instructions,
 
 ## When you continue
 
-1. Run `handon-work`, or start with: "Read `handoff-<topic>.md`, check it against the project, and tell me the next step."
+1. Run `handon-work`, or start with: "Read `handoff-<topic>.md`, check it against the project, and tell me the next step." If you work in a Git worktree, give the full path to the file in the main checkout.
 2. Correct anything that changed since.
 3. Update the same file when you stop again.
 4. Delete it when the work is done, after moving lasting decisions to their permanent place.

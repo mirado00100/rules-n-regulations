@@ -17,3 +17,10 @@ The handoff files are meant to stay out of Git. If they aren't ignored yet, `han
 /plugin marketplace add mirado00100/rules-n-regulations
 /plugin install workflow@rules-n-regulations
 ```
+
+This installs the skills for all your projects. To get a newer version later, run this in a terminal, then restart Claude Code:
+
+```
+claude plugin marketplace update rules-n-regulations
+claude plugin update workflow@rules-n-regulations
+```

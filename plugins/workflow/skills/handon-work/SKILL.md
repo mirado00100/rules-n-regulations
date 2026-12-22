@@ -10,7 +10,7 @@ Continue from the file that `handoff-work` wrote. Built-in `/resume` reopens an 
 
 ## 1. Find the handoff
 
-List `handoff-*.md` in the project root with `ls`, because search tools often skip ignored files. Files ending in `-notes.md` are detail for the handoff they belong to.
+List `handoff-*.md` in the project root with `ls`, because search tools often skip ignored files. In a linked Git worktree, list the main checkout too, which `git worktree list` shows first. Files ending in `-notes.md` are detail for the handoff they belong to.
 
 - **One handoff, or one that matches the topic given:** read it.
 - **Several:** list each with its goal, and ask which one.
@@ -21,6 +21,8 @@ Read the linked notes only when the next action needs them.
 ## 2. Compare it with the project
 
 Check each claim in the State section that the project can answer: branch, last commit, changed files, files it names, tests if they are quick. The project is right when they differ.
+
+When the State section names a worktree, run these checks there, and tell the user the work continues there. If that worktree is gone, say so, and look for its branch before calling the work missing.
 
 ## 3. Report, then wait
 
