@@ -1,0 +1,12 @@
+{
+  "name": "rules-n-regulations",
+  "owner": { "name": "Mirado", "url": "https://github.com/mirado00100" },
+  "description": "Guidelines for working with AI agents, as installable skills.",
+  "plugins": [
+    {
+      "name": "workflow",
+      "source": "./plugins/workflow",
+      "description": "Skills for everyday work with Claude Code, such as stopping work in one session and continuing it in another."
+    }
+  ]
+}
