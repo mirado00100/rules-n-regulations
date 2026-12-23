@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this repo is
 
-Public guidelines for using AI models and agents at work, written for anyone to adopt. The content comes in two forms:
+How we work, written as rules that people and AI agents both follow. It is public, for anyone to adopt. The content comes in two forms:
 
 - **Policies**: documents for people to read.
 - **Agent instructions**: files for agents to load and follow (`CLAUDE.md`, `AGENTS.md`, skills), meant to be reused in other projects.

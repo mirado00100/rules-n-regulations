@@ -2,9 +2,9 @@
 
 [![Validate plugins](https://github.com/mirado00100/rules-n-regulations/actions/workflows/validate.yml/badge.svg)](https://github.com/mirado00100/rules-n-regulations/actions/workflows/validate.yml)
 
-Guidelines for using AI models and agents at work, free for anyone to adopt.
+How we work, written as rules that people and AI agents both follow. Free for anyone to adopt.
 
-Each topic comes in two matching parts: a policy for people to read, and instructions or skills for AI agents to follow.
+Each topic comes in two matching parts: a policy for people to read, and instructions or skills that make AI agents work the same way.
 
 | Topic | For people | For agents |
 | --- | --- | --- |

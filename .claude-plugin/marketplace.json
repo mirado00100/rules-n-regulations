@@ -1,7 +1,7 @@
 {
   "name": "rules-n-regulations",
   "owner": { "name": "Mirado", "url": "https://github.com/mirado00100" },
-  "description": "Guidelines for working with AI agents, as installable skills.",
+  "description": "How we work, written as rules that people and AI agents both follow.",
   "plugins": [
     {
       "name": "workflow",
