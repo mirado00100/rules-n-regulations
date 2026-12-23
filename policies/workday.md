@@ -26,7 +26,7 @@ If you forget to finish a day, sort it out the next morning.
 
 ## The day file
 
-One file, `day.md`, carries this from evening to morning. It sits in your private workflow folder, beside your handoffs and holds only the current day: it is rewritten each time, so it isn't a history of your work. Keep passwords, keys and personal data out of it, because the agent reads it. See [Data privacy](data-privacy.md).
+One file, `day.md`, carries this from evening to morning. It sits beside your handoffs in your private workflow folder. It holds only the current day and is rewritten each time, so it isn't a history of your work. Keep passwords, keys and personal data out of it, because the agent reads it. See [Data privacy](data-privacy.md).
 
 ## Why it works
 

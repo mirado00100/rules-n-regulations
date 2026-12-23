@@ -12,7 +12,7 @@ How we work, written as rules that people and AI agents both follow. It is publi
 ## Working on the content
 
 - Write one file per topic, paired by filename: `policies/<topic>.md` for people, `agents/<topic>.md` for agents. When a rule changes in one, update its counterpart in the same change so both say the same thing.
-- When the agent side is something to run rather than rules to load, write it as skills in a plugin, `plugins/<plugin>/skills/<name>/SKILL.md`, instead of an `agents/` file. Pairs: `policies/session-handoff.md` with the `handoff-work` and `handon-work` skills in `plugins/workflow`. General work habits go in the `workflow` plugin; list each new skill in its `README.md`.
+- When the agent side is something to run rather than rules to load, write it as skills in a plugin, `plugins/<plugin>/skills/<name>/SKILL.md`, instead of an `agents/` file. Pairs, all in `plugins/workflow`: `policies/session-handoff.md` with the `handoff-work` and `handon-work` skills, and `policies/workday.md` with `begin-day` and `finish-day`. General work habits go in the `workflow` plugin; list each new skill in its `README.md`.
 - `.claude-plugin/marketplace.json` lists the plugins so people can install them. After changing a skill, raise `version` in its `plugin.json` and run `claude plugin validate` on the plugin folder.
 - Write for a public reader: use generic examples, and keep internal tools, people's names and company details out.
 - Treat every agent instruction file except this one as content to edit. Only this root `CLAUDE.md` governs work in this repo.
