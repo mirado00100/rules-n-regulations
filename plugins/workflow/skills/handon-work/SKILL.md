@@ -10,7 +10,7 @@ Continue from the file that `handoff-work` wrote. Built-in `/resume` reopens an 
 
 ## 1. Find the handoff
 
-If the user points to a file, read that one. Otherwise read `handoffFolder` from `~/.config/workflow/config.json`. If the file, the key or the folder is missing, follow [folder-setup.md](../../folder-setup.md) first.
+If the user points to a file, read that one. Otherwise read `workflowFolder` from `~/.config/workflow/config.json`. If the file, the key or the folder is missing, follow [folder-setup.md](../../folder-setup.md) first.
 
 Find every `handoff-*.md` under that folder, in all project subfolders. Files ending in `-notes.md` are detail for the handoff they belong to. Also look in the current project's root and main checkout, where older handoffs were saved.
 
@@ -18,7 +18,7 @@ Find every `handoff-*.md` under that folder, in all project subfolders. Files en
 - **Several:** list each with its project, goal and date, those of the current project first, and ask which one.
 - **None:** say where you looked, and ask the user where the work is.
 
-If the chosen handoff is in a project and not tracked by Git, offer to move it and its notes to `<handoffFolder>/<project>/`, where `<project>` is the repository name from the remote URL, or the main checkout's folder name without a remote. When moving:
+If the chosen handoff is in a project and not tracked by Git, offer to move it and its notes to `<workflowFolder>/<project>/`, where `<project>` is the repository name from the remote URL, or the main checkout's folder name without a remote. When moving:
 
 - If that folder holds handoffs from a different repository with the same name, use `<owner>-<project>`.
 - If a file with the same name is already there, keep both until the user agrees on a merged version.

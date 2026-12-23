@@ -1,17 +1,21 @@
-# Set up the handoff folder
+# Set up the workflow folder
 
-Shared by `handoff-work` and `handon-work`, for when `~/.config/workflow/config.json` gives no usable folder.
+Shared by all the skills in this plugin, for when `~/.config/workflow/config.json` gives no usable folder.
 
 The config is one file per computer, used from every project:
 
 ```json
-{ "handoffFolder": "/absolute/path/to/handoffs" }
+{ "workflowFolder": "/absolute/path/to/workflow" }
 ```
 
-## No config, or no `handoffFolder` in it
+## The config has `handoffFolder` but no `workflowFolder`
 
-1. Ask the user where to save handoffs, with this explanation: "This folder holds the handoff files from all your projects on this computer, so any session can find them and continue the work. Choose a private folder outside your repositories." Suggest `~/handoffs`.
-2. If the chosen folder is inside a Git repository (`git -C <folder or its nearest existing parent> rev-parse --show-toplevel`), tell the user that Git could publish the handoffs, and confirm the choice.
+The setting had that name before version 0.4.0. Rename the key to `workflowFolder`, keep its path and any other keys, and tell the user. The folder and its files stay where they are.
+
+## No config, or neither key in it
+
+1. Ask the user which folder to use, with this explanation: "This folder holds your day file and the handoff files from all your projects on this computer, so any session can find them and continue the work. Choose a private folder outside your repositories." Suggest `~/workflow`.
+2. If the chosen folder is inside a Git repository (`git -C <folder or its nearest existing parent> rev-parse --show-toplevel`), tell the user that Git could publish these files, and confirm the choice.
 3. Create the folder. Write its absolute path, with `~` expanded, to the config, keeping any other keys already there.
 
 ## The config names a folder that doesn't exist

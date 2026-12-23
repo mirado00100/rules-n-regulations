@@ -1,6 +1,6 @@
 # 1. Keep all handoffs in one folder per computer
 
-Date: 2026-12-22. Status: accepted.
+Date: 2026-12-22. Status: accepted. The setting was renamed to `workflowFolder` in [ADR 2](0002-one-day-file.md).
 
 ## Context
 

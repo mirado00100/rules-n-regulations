@@ -9,6 +9,7 @@ Each topic comes in two matching parts: a policy for people to read, and instruc
 | Topic | For people | For agents |
 | --- | --- | --- |
 | **Data privacy:** what you can share with AI tools | [Policy](policies/data-privacy.md) | [Instructions](agents/data-privacy.md) |
+| **Workday:** beginning and finishing the day | [Policy](policies/workday.md) | [`workflow` plugin](plugins/workflow/README.md) |
 | **Session handoff:** stopping work with an agent and continuing it later | [Policy](policies/session-handoff.md) | [`workflow` plugin](plugins/workflow/README.md) |
 
 ## Use the policies
@@ -31,7 +32,7 @@ In Claude Code:
 /plugin install workflow@rules-n-regulations
 ```
 
-Then run `/workflow:handoff-work` when you stop, and `/workflow:handon-work` in a new session to continue. The [plugin's README](plugins/workflow/README.md) explains both skills and how to update them.
+Then run `/workflow:begin-day` and `/workflow:finish-day` around your workday. Run `/workflow:handoff-work` when you stop a piece of work, and `/workflow:handon-work` in a new session to continue it. The [plugin's README](plugins/workflow/README.md) explains the skills and how to update them.
 
 ## License
 

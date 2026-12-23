@@ -25,7 +25,7 @@ If you have more detail than fits, put it in a second file, `handoff-<topic>-not
 
 ## Where to keep it
 
-Keep the handoffs from all your projects in one private folder on your computer, outside your repositories, with a subfolder per project: `<your folder>/<project>/handoff-<topic>.md`. You can then find any unfinished work in one place, and Git can't publish a handoff by accident. Leave the date out of the name, because you update the same file.
+Keep the handoffs from all your projects in one private folder on your computer, the workflow folder, outside your repositories, with a subfolder per project: `<your folder>/<project>/handoff-<topic>.md`. You can then find any unfinished work in one place, and Git can't publish a handoff by accident. Leave the date out of the name, because you update the same file.
 
 The skills ask for this folder the first time and save your choice in `~/.config/workflow/config.json`, which applies to every project on the computer.
 

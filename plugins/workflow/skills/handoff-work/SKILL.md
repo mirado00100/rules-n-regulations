@@ -10,9 +10,9 @@ Write one handoff file per piece of work, for a reader who has none of this conv
 
 ## 1. Choose the file
 
-Read `handoffFolder` from `~/.config/workflow/config.json`. If the file, the key or the folder is missing, follow [folder-setup.md](../../folder-setup.md) first.
+Read `workflowFolder` from `~/.config/workflow/config.json`. If the file, the key or the folder is missing, follow [folder-setup.md](../../folder-setup.md) first.
 
-The file is `<handoffFolder>/<project>/handoff-<topic>.md`:
+The file is `<workflowFolder>/<project>/handoff-<topic>.md`:
 
 - `<project>` is the repository name from the remote URL. Without a remote, it is the name of the main checkout's folder, listed first by `git worktree list`. Outside Git, it is the project folder's name, or a short subject when the work has no folder.
 - `<topic>` is short, with no date.
@@ -21,7 +21,7 @@ If that project folder already holds handoffs from a different repository with t
 
 If a handoff for this work exists there, update it: keep the decisions that still hold, with their confirmed or proposed status, and remove what is finished or no longer true.
 
-Handoffs used to live in the project itself. If the project root, the current worktree or the main checkout has a `handoff-*.md` for this work, offer to move it and its notes to the handoff folder. If both places have one, merge them and ask before deleting the old file. If the old file is tracked by Git (`git ls-files`), someone shared it on purpose: update it where it is instead of writing one in the handoff folder, and tell the user the change will show up in Git.
+Handoffs used to live in the project itself. If the project root, the current worktree or the main checkout has a `handoff-*.md` for this work, offer to move it and its notes to the workflow folder. If both places have one, merge them and ask before deleting the old file. If the old file is tracked by Git (`git ls-files`), someone shared it on purpose: update it where it is instead of writing one in the workflow folder, and tell the user the change will show up in Git.
 
 ## 2. Check the state
 

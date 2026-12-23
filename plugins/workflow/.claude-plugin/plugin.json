@@ -1,7 +1,7 @@
 {
   "name": "workflow",
-  "version": "0.3.0",
-  "description": "Skills for everyday work with Claude Code, such as stopping work in one session and continuing it in another.",
+  "version": "0.4.0",
+  "description": "Skills for everyday work with Claude Code, such as beginning and finishing the day, or stopping work in one session and continuing it in another.",
   "author": { "name": "Mirado", "url": "https://github.com/mirado00100" },
   "repository": "https://github.com/mirado00100/rules-n-regulations",
   "license": "MIT"
