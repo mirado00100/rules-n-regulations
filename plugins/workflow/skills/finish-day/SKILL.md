@@ -1,6 +1,6 @@
 ---
 name: finish-day
-description: Finish the workday by recording what was done and giving everything unfinished a next step. Use when the user ends their day or asks to wrap up today. To stop one piece of work only, use handoff-work.
+description: Finish the workday by recording what was done and giving everything unfinished a next step. Use when the user ends their day or asks to wrap up today. For one piece of work only, use handoff-work to stop it or finish-work to close it.
 ---
 
 # Finish the day
@@ -39,6 +39,8 @@ Propose the next steps yourself so the user only has to correct them. This step 
 
 - List what exists only on this computer: uncommitted files, unpushed commits and stashes, by project. Leave committing and pushing to the user.
 - For work in this conversation that needs more than one line to continue, offer `handoff-work`. For work done in another session, tell the user to run it there, because that session has the details.
+
+- For work that seems complete, offer `finish-work`, today or as a next step.
 
 ## 4. Choose what comes first
 

@@ -18,11 +18,11 @@ Read `day.md`. What it shows decides the start:
 - **Already planned today:** show the plan and ask what changed. Update it instead of starting over.
 - **Finished today:** ask whether the user is starting again today, which keeps today's **Done**, or planning the next working day. Date the plan accordingly.
 - **Planned for a later day:** show the plan and ask whether to change it or to work on it today, which changes its date to today.
-- **No file:** say this is the first day, and start from the handoffs and the user's answers.
+- **No file:** say this is the first day, and start from the handoffs, the work files and the user's answers.
 
 ## 2. See what is waiting
 
-- List every open handoff with its project and next action.
+- List every handoff with its project and next action, and every work file not in `done/` that has no handoff, with its first step not ticked.
 - In each project, check for uncommitted changes, unpushed commits, and commits by others since the last day. Use what is already on this computer, and say that remote changes may be missing unless the user has you fetch.
 - If a calendar tool is connected, read today's events. Otherwise ask in step 3.
 
@@ -50,4 +50,4 @@ Every open item ends up in the plan, kept in **Open** with a date, or dropped by
 
 ## 5. Save and start
 
-Write `day.md` with status `planned`, then show the plan. Offer to start the main task, with `handon-work` if it has a handoff.
+Write `day.md` with status `planned`, then show the plan. Offer to start the main task: with `handon-work` if it has a handoff or a work file, or with `begin-work` if it still needs to be defined.
